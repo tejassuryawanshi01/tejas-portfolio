@@ -27,7 +27,7 @@ const projects = [
 
     github: "",
 
-    live: "",
+    live: "https://ai-medical-agent-lovat.vercel.app/",
 
     status: "Completed",
 
