@@ -57,7 +57,7 @@ const projects = [
     github:
       "https://github.com/tejassuryawanshi01/AI-Stress-Detection-System-Mediapipe",
 
-    live: "",
+    live: "https://ai-stress-detection-system-mediapipe-1.onrender.com",
 
     status: "Completed",
 
