@@ -10,10 +10,13 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import BackToTop from "./components/BackToTop";
 import ScrollProgress from "./components/ScrollProgress";
+import { ThemeProvider } from "./components/ThemeProvider";
+import PortfolioGuide from "./components/PortfolioGuide";
 
 function App() {
   return (
-    <>
+    <ThemeProvider>
+      <div className="site-shell">
       <ScrollProgress />
       <Navbar />
       <main>
@@ -30,7 +33,9 @@ function App() {
       </main>
       <Footer />
       <BackToTop />
-    </>
+      <PortfolioGuide />
+      </div>
+    </ThemeProvider>
   );
 }
 
