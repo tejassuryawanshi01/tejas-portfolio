@@ -166,7 +166,7 @@ const projects = [
     github:
       "https://github.com/tejassuryawanshi01/Final-project-wildlife-website",
 
-    live: "",
+    live: "https://wildlifemlg.infinityfree.io/",
 
     status: "Completed",
 
