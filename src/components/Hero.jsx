@@ -27,12 +27,21 @@ function Hero() {
             {socials.map((item) => { const Icon = item.icon; return <a key={item.id} href={item.url} target="_blank" rel="noreferrer" aria-label={item.label} className="inline-flex items-center gap-2 transition hover:text-[var(--accent)]"><Icon />{item.label}</a>; })}
           </div>
         </motion.div>
-        <motion.div initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: .8, delay: .15 }} className="border border-[var(--line)] bg-[var(--surface)] p-5 md:p-7">
+        <motion.div initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: .8, delay: .15 }} className="flex flex-col gap-5">
+          <div className="flex items-center gap-5 border border-[var(--line)] bg-[var(--surface)] p-4 md:p-5">
+            <img src="/profile.webp" alt={`${profile.fullName} profile portrait`} className="size-24 shrink-0 rounded-full border-2 border-[var(--accent)] object-cover md:size-32" />
+            <div>
+              <p className="font-mono text-xs uppercase tracking-[.18em] text-[var(--accent)]">The person behind the work</p>
+              <p className="mt-2 text-sm leading-6 text-[var(--muted)]">A personal portfolio for {profile.fullName}, grounded in real projects, research, and continuous learning.</p>
+            </div>
+          </div>
+          <div className="border border-[var(--line)] bg-[var(--surface)] p-5 md:p-7">
           <div className="flex items-center justify-between border-b border-[var(--line)] pb-4 font-mono text-xs uppercase tracking-[.18em] text-[var(--muted)]"><span>How I approach a problem</span><span className="text-[var(--accent)]">/ pipeline</span></div>
           <div className="flex flex-col gap-3 py-7 font-mono text-sm">
             {[["01", "A real problem"], ["02", "AI, data, or tools"], ["03", "A useful interface"], ["04", "A result someone can use"]].map(([number, label], index) => <div key={number} className="flex items-center gap-4"><span className="text-[var(--accent)]">{number}</span><div className="flex-1 border border-[var(--line)] bg-[var(--surface-raised)] px-4 py-3 text-[var(--text)]">{label}</div>{index < 3 && <span className="hidden text-[var(--muted)] sm:block">↓</span>}</div>)}
           </div>
           <p className="border-t border-[var(--line)] pt-4 text-sm leading-6 text-[var(--muted)]">The visual language stays close to the work: tools, models, interfaces, and clear outcomes.</p>
+          </div>
         </motion.div>
       </div>
     </section>
